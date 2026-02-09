@@ -1,0 +1,7 @@
+{
+  "name": "Amz-Clone AI Shop",
+  "description": "A high-performance Amazon-style shopping application with AI-powered search grounding, product descriptions, and an interactive shopping experience.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
