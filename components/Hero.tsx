@@ -12,7 +12,7 @@ const Hero: React.FC = () => {
       />
       <div className="absolute top-10 left-1/2 transform -translate-x-1/2 z-20 w-full max-w-7xl px-4">
         <div className="bg-white p-4 text-center rounded shadow-sm">
-          <p className="text-sm">You are on amz-clone.com. You can also shop on Amazon for millions of products with fast local delivery. <a href="#" className="text-blue-700 hover:underline">Click here to go to amazon.com</a></p>
+          <p className="text-sm">You are on vibe-shopper.com. Enjoy an AI-first shopping experience with millions of products at your fingertips. <a href="#" className="text-blue-700 hover:underline">Explore featured deals here</a></p>
         </div>
       </div>
     </div>

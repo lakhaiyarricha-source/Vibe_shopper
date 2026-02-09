@@ -39,8 +39,8 @@ const Navbar: React.FC<NavbarProps> = ({ onSearch, cartCount, onOpenCart, curren
       <div className="amazon-blue px-2 md:px-4 py-1.5 flex items-center gap-2 md:gap-4 h-14 md:h-16">
         {/* Logo */}
         <div className="flex items-baseline cursor-pointer hover:outline hover:outline-1 outline-white p-1 shrink-0">
-          <span className="text-xl md:text-2xl font-bold tracking-tight">amz</span>
-          <span className="text-yellow-500 font-bold text-xl md:text-2xl">.clone</span>
+          <span className="text-xl md:text-2xl font-bold tracking-tight">Vibe</span>
+          <span className="text-yellow-500 font-bold text-xl md:text-2xl ml-0.5">shopper</span>
           {isBusinessUser && (
             <span className="ml-2 bg-slate-700 text-white text-[10px] px-1.5 py-0.5 rounded font-bold border border-slate-500 uppercase tracking-tighter">Business</span>
           )}
@@ -68,7 +68,7 @@ const Navbar: React.FC<NavbarProps> = ({ onSearch, cartCount, onOpenCart, curren
           <input
             type="text"
             className="flex-1 min-w-0 px-3 text-black outline-none text-sm rounded-l sm:rounded-none"
-            placeholder="Search Amz-Clone"
+            placeholder="Search Vibe Shopper"
             value={searchInput}
             onChange={(e) => setSearchInput(e.target.value)}
           />

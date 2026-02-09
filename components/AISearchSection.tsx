@@ -14,7 +14,7 @@ const AISearchSection: React.FC<AISearchSectionProps> = ({ insights, loading }) 
     <div className="bg-white border-2 border-yellow-400 rounded-lg p-6 mb-8 shadow-sm">
       <div className="flex items-center gap-2 mb-4">
         <i className="fa-solid fa-sparkles text-yellow-500 text-xl"></i>
-        <h2 className="text-lg font-bold">Amz-Clone AI Shopping Insight</h2>
+        <h2 className="text-lg font-bold">Vibe Shopper AI Insight</h2>
       </div>
 
       {loading ? (

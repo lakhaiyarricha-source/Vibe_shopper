@@ -191,17 +191,17 @@ const App: React.FC = () => {
               <h4 className="font-bold mb-4">Get to Know Us</h4>
               <p className="text-sm text-gray-300 cursor-pointer hover:underline">Careers</p>
               <p className="text-sm text-gray-300 cursor-pointer hover:underline">Blog</p>
-              <p className="text-sm text-gray-300 cursor-pointer hover:underline">About Amz-Clone</p>
+              <p className="text-sm text-gray-300 cursor-pointer hover:underline">About Vibe Shopper</p>
             </div>
             <div className="space-y-2">
               <h4 className="font-bold mb-4">Make Money with Us</h4>
-              <p className="text-sm text-gray-300 cursor-pointer hover:underline">Sell on Amz-Clone</p>
-              <p className="text-sm text-gray-300 cursor-pointer hover:underline">Supply to Amz-Clone</p>
+              <p className="text-sm text-gray-300 cursor-pointer hover:underline">Sell on Vibe Shopper</p>
+              <p className="text-sm text-gray-300 cursor-pointer hover:underline">Supply to Vibe Shopper</p>
               <p className="text-sm text-gray-300 cursor-pointer hover:underline">Become an Affiliate</p>
             </div>
             <div className="space-y-2">
               <h4 className="font-bold mb-4">Payment Products</h4>
-              <p className="text-sm text-gray-300 cursor-pointer hover:underline">Amz-Clone Card</p>
+              <p className="text-sm text-gray-300 cursor-pointer hover:underline">Vibe Rewards Card</p>
               <p className="text-sm text-gray-300 cursor-pointer hover:underline">Shop with Points</p>
               <p className="text-sm text-gray-300 cursor-pointer hover:underline">Reload Your Balance</p>
             </div>
@@ -215,10 +215,10 @@ const App: React.FC = () => {
         </div>
         <div className="amazon-blue text-white py-8 border-t border-gray-700 text-center">
            <div className="flex justify-center items-baseline mb-4">
-            <span className="text-xl font-bold">amz</span>
-            <span className="text-yellow-500 font-bold">.clone</span>
+            <span className="text-xl font-bold">Vibe</span>
+            <span className="text-yellow-500 font-bold ml-1">shopper</span>
           </div>
-          <p className="text-xs text-gray-400">© 2024, Amz-Clone.com, Inc. or its affiliates. Built with Gemini AI.</p>
+          <p className="text-xs text-gray-400">© 2024, VibeShopper.com, Inc. or its affiliates. Built with Gemini AI.</p>
         </div>
       </footer>
 
